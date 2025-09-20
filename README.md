@@ -8,7 +8,7 @@ This is a backend service for managing assembly parts and inventory. It supports
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository_url>
+    git clone https://github.com/ancypeter2k/Backend-Coding-Task---TypeScript.git
     cd assembly-inventory
     ```
 
